@@ -1,0 +1,41 @@
+# Virtual environments
+venv/
+venv310/
+.venv/
+env/
+ENV/
+*.env
+
+# Python cache & artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# ML model artifacts
+*.h5
+*.pkl
+model/
+checkpoints/
+data/
+datasets/
+
+# Teachable Machine artifacts
+*.tmv
+exports/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
